@@ -1,0 +1,9 @@
+node_modules/
+*.txt
+*.md
+!README.md
+*.json
+!package.json
+!package-lock.json
+*.jsonl
+.DS_Store

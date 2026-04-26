@@ -1,0 +1,46 @@
+{
+  "name": "repo-context",
+  "version": "1.0.0",
+  "description": "Scan a codebase and convert it into a structured, AI-ready context file. Supports txt, markdown, json, and jsonl output with smart ordering, .gitignore awareness, chunking, and AI prompt wrapping.",
+  "main": "bin/cli.js",
+  "scripts": {
+    "test": "node bin/cli.js --help"
+  },
+  "keywords": [
+    "cli",
+    "codebase",
+    "context",
+    "ai",
+    "llm",
+    "chatgpt",
+    "claude",
+    "repo",
+    "flatten",
+    "code-to-text",
+    "developer-tools",
+    "prompt-engineering",
+    "code-review"
+  ],
+  "author": "monasweata99",
+  "license": "MIT",
+  "type": "commonjs",
+  "bin": {
+    "repo-context": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/monasweata99/repo-context"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "commander": "^14.0.3",
+    "ignore": "^7.0.5"
+  }
+}
